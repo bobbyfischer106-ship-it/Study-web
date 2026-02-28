@@ -1,0 +1,5 @@
+{
+  "name": "AI EduPlatform BD",
+  "description": "An AI-powered educational platform for Class 8 students in Bangladesh, featuring mock tests, AI tutors, and interactive learning.",
+  "requestFramePermissions": ["microphone"]
+}
